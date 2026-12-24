@@ -28,6 +28,7 @@ Your Boss takes the **strengths** of the legends and refuses their **downfalls**
 | [04-the-family.md](04-the-family.md) | How he builds a loyal crew from nobody |
 | [05-daily-protocol.md](05-daily-protocol.md) | Daily routine, 90-day campaign and tracker |
 | [06-war-journal.md](06-war-journal.md) | Weekly review — where empires are actually built |
+| [hq/index.html](hq/index.html) | The headquarters: Kael's interactive command center |
 
 ## How to use this base
 

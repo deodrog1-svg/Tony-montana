@@ -11,7 +11,7 @@ Ideas to start from (or make your own):
 - **The Architect** — the one who builds empires
 - Your last name + "the Boss"
 
-**My Boss's name:** `[                    ]`
+**My Boss's name:** `Kael`
 
 ## The origin story
 Every legend has one. Tony came off a boat with nothing. Vito was an orphan. Tommy came home
@@ -51,7 +51,7 @@ do before anything important — a meeting, a workout, a hard conversation.
 Examples: put on a specific watch or ring, fix your collar, 3 slow breaths + say the name in
 your head, a specific song in your headphones.
 
-**My switch:** `[                    ]`
+**My switch:** `Whenever this world needs me`
 
 When the switch is on, you ask one question before every decision:
 > **"What would the Boss do?"**
